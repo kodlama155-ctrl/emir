@@ -1,6 +1,6 @@
 {
   "name": "Emir Repository",
-  "description": "Emir TV & DiziKorea Otomatik Akış Deposu",
+  "description": "CloudStream TR & DiziKorea Otomatik Akış Deposu",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/kodlama155-ctrl/emir/builds/plugins.json"
